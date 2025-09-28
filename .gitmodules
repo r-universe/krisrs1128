@@ -8,3 +8,6 @@
 [submodule "multimedia"]
 	path = multimedia
 	url = https://github.com/krisrs1128/multimedia
+[submodule "structSSI"]
+	path = structSSI
+	url = https://github.com/krisrs1128/structssi
